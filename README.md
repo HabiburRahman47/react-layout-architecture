@@ -105,8 +105,8 @@ src/
 ### Clone the Repository
 
 ``` bash
-git clone https://github.com/YOUR_USERNAME/taskflow.git
-cd taskflow/frontend
+git clone https://github.com/HabiburRahman47/react-layout-architecture.git
+cd react-layout-architecture
 ```
 
 ### Install Dependencies
